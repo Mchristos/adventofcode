@@ -26,13 +26,13 @@ def describe(inp):
 async def setup(year=2024, day=1):
     msgs = [
         (f"# Advent of Code {year} Day {day}", "note"),
-        (intro, "note"),
+        # (intro, "note"),
         ("from aocd import get_puzzle\nfrom IPython.display import HTML\nfrom fastcore.utils import *", "code"),
         (f"p = get_puzzle(year={year}, day={day})", "code"),
         ("inp = p.input_data\ndescribe(inp)\ninp[:200]", "code"),
-        ("desc = ''.join(p._get_prose().split('---')[1:])\nHTML(desc)", "code"),
+        # ("desc = ''.join(p._get_prose().split('---')[1:])\nHTML(desc)", "code"),
         ("## Part 1", "note"),
-        ("Can you summarize the problem for part 1 in $`desc` concisely?", "prompt"),
+        # ("Can you summarize the problem for part 1 in $`desc` concisely?", "prompt"),
     ]
     msgid = None
     for content, kind in msgs:
